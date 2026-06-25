@@ -1,0 +1,7 @@
+#!/bin/bash
+
+source venv/bin/activate
+
+cd src && fastapi dev
+
+deactivate
