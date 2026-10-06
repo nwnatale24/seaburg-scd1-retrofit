@@ -1,0 +1,36 @@
+{
+  "enabled": false,
+  "gpiochip": 0,
+  "keypad": {
+    "enabled": true,
+    "rows": [5, 6, 13, 19],
+    "columns": [16, 20, 21],
+    "debounce_ms": 30,
+    "scan_ms": 10,
+    "keys": [["1", "2", "3"], ["4", "5", "6"], ["7", "8", "9"], ["ENTER", "0", "RESET"]]
+  },
+  "lamps": {
+    "enabled": false,
+    "outputs": {
+      "disk": {"gpio": 17, "active_low": false},
+      "track": {"gpio": 27, "active_low": false},
+      "reserved1": {"gpio": 22, "active_low": false},
+      "reserved2": {"gpio": 23, "active_low": false}
+    }
+  },
+  "display": {
+    "enabled": false,
+    "electrical_interface_confirmed": false,
+    "data": 10,
+    "clock": 11,
+    "latch": 8,
+    "oe": 25,
+    "register_count": 2,
+    "slot_ms": 2,
+    "grids_active_low": false,
+    "segments_active_low": false,
+    "grid_bits": [0, 1, 2, 3, 4, 5],
+    "segment_bits": {"a": 8, "b": 9, "c": 10, "d": 11, "e": 12, "f": 13, "g": 14},
+    "auxiliary_bits": {}
+  }
+}
